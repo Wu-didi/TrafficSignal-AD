@@ -4,12 +4,12 @@ This repository contains the **TrafficSignal-AD** dataset, which is designed for
 
 **Note:** The dataset  will be made publicly available once the associated paper is accepted for publication.
 
+## Data Annootation rules
+
 ![1763030132706](image/README/1763030132706.png "Data Annotation Rules")
 
-Data Annootation rules
+## Example of Detection Results
 
-
+Below is an example image showing the detection results of traffic signal anomalies. The framework identifies and classifies signal states accurately, which is essential for real-time traffic signal anomaly detection.
 
 ![1763030310747](image/README/1763030310747.png)
-
-detection result
