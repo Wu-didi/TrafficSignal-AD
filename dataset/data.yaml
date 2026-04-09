@@ -1,0 +1,10 @@
+
+  0: normal_signal
+  1: multi_signal
+  2: abnormal_signal
+  3: left
+  4: straight
+  5: right
+  6: uturn
+  7: circle
+  8: other
